@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LTV Calculator – Customer Lifetime Value, LTV:CAC and Payback</title>
+  <meta name="description" content="Free LTV calculator: enter monthly revenue per customer, gross margin and churn to get customer lifetime value. Add CAC to see LTV:CAC and payback.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/ltv-calculator/">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LTV Calculator – customer lifetime value, LTV:CAC and payback">
+  <meta property="og:description" content="Revenue, margin and churn in, LTV, LTV:CAC and payback out. Free, in your browser.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/ltv-calculator/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "LTV Calculator",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/ltv-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "Calculates customer lifetime value (LTV), customer lifetime, LTV to CAC ratio and CAC payback from monthly revenue per customer, gross margin and churn.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do you calculate customer lifetime value?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Multiply monthly revenue per customer by gross margin, then divide by monthly churn. 50 a month at an 80% margin with 5% churn gives an LTV of 50 × 0.8 ÷ 0.05 = 800." } },
+      { "@type": "Question", "name": "What is a good LTV to CAC ratio?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Many subscription businesses aim for an LTV of at least three times CAC. That is a rule of thumb. Also check payback: how many months it takes to earn back what you spent to win the customer." } },
+      { "@type": "Question", "name": "How does churn affect LTV?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Strongly. LTV is inversely proportional to churn: halve the churn and LTV doubles. A customer’s average lifetime in months is 1 ÷ churn." } },
+      { "@type": "Question", "name": "What is CAC payback?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The number of months of gross profit from a customer needed to cover the cost of winning them. CAC ÷ monthly gross profit per customer. With a CAC of 200 and 40 of gross profit a month, it is 5 months." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Calculators">
+        <a href="../roas-calculator/">ROAS</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM</a>
+        <a href="../ad-budget-calculator/">Ad budget</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-ltv">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>LTV Calculator</h1>
+      <p class="lead">Enter monthly revenue per customer, gross margin and monthly churn to get customer lifetime value. Add your acquisition cost to see LTV:CAC and how many months it takes to pay back.</p>
+    </section>
+
+    <div class="tool">
+      <div id="calc"></div>
+      <aside class="promo">
+        <img src="../assets/icon.png" alt="" width="44" height="44">
+        <h2>Run LTV scenarios in your browser side panel</h2>
+        <p>Ad ROI Calculator for Chrome sits in the browser side panel. Change churn or margin and watch LTV and payback move. The panel stays open when you switch tabs.</p>
+        <ul>
+          <li>LTV, CAC, payback and churn</li>
+          <li>Ready funnels for subscriptions</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-ltv">Add to Chrome — free</a>
+        <p class="fine">The free version sends no data anywhere.</p>
+      </aside>
+    </div>
+
+    <article class="prose">
+      <h2>How to calculate LTV</h2>
+      <span class="formula">LTV = Monthly revenue per customer × Gross margin ÷ Monthly churn</span>
+      <p>Say a customer pays 50 a month, your gross margin is 80% and 5% of customers leave each month. Monthly gross profit per customer is 50 × 0.8 = 40. LTV = 40 ÷ 0.05 = <strong>800</strong>.</p>
+      <p>The 0.05 does double duty. A customer stays on average 1 ÷ churn = 1 ÷ 0.05 = <strong>20 months</strong>, and 20 months × 40 = 800.</p>
+
+      <h2>LTV : CAC and payback</h2>
+      <p>LTV tells you what a customer is worth. <a href="../cac-calculator/">CAC</a> tells you what it cost to win one. Two ways to put them together:</p>
+      <span class="formula">LTV : CAC = LTV ÷ CAC</span>
+      <span class="formula">CAC payback (months) = CAC ÷ Monthly gross profit per customer</span>
+      <p>With a CAC of 200: LTV : CAC = 800 ÷ 200 = 4, and payback is 200 ÷ 40 = 5 months. Many subscription businesses aim for an LTV of at least three times CAC. That is a rule of thumb, not a law. Payback matters because until you get the money back, it is tied up.</p>
+
+      <h2>Churn is the biggest lever</h2>
+      <p>Cutting churn from 5% to 2.5% doubles customer lifetime and doubles LTV, from 800 to 1,600. Try it in the calculator: type 2.5 into monthly churn.</p>
+
+      <h2>What this model assumes</h2>
+      <p>The formula assumes revenue per customer and churn stay the same every month, and it does not discount future money. For a quick plan that is fine. For a store with repeat orders, use average revenue per customer per month over the whole relationship.</p>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>How do you calculate customer lifetime value?</summary>
+          <p>Multiply monthly revenue per customer by gross margin, then divide by monthly churn. 50 a month at an 80% margin with 5% churn gives an LTV of 50 × 0.8 ÷ 0.05 = 800.</p></details>
+        <details><summary>What is a good LTV to CAC ratio?</summary>
+          <p>Many subscription businesses aim for an LTV of at least three times CAC. That is a rule of thumb. Also check payback: how many months it takes to earn back what you spent to win the customer.</p></details>
+        <details><summary>How does churn affect LTV?</summary>
+          <p>Strongly. LTV is inversely proportional to churn: halve the churn and LTV doubles. A customer’s average lifetime in months is 1 ÷ churn.</p></details>
+        <details><summary>What is CAC payback?</summary>
+          <p>The number of months of gross profit from a customer needed to cover the cost of winning them. CAC ÷ monthly gross profit per customer. With a CAC of 200 and 40 of gross profit a month, it is 5 months.</p></details>
+      </div>
+
+      <h2>More calculators</h2>
+      <div class="related">
+        <a href="../cac-calculator/"><strong>CAC calculator</strong><span>Acquisition cost, payback and LTV:CAC</span></a>
+        <a href="../cpa-calculator/"><strong>CPA calculator</strong><span>Cost per customer and break-even CPA</span></a>
+        <a href="../roi-calculator/"><strong>Marketing ROI calculator</strong><span>ROI, ROAS and profit after ads</span></a>
+        <a href="../marketing-metrics-calculator/"><strong>Marketing metrics calculator</strong><span>Any metric in any order</span></a>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div>
+        <h2>Your LTV, one click away in every tab</h2>
+        <p>Get the same calculator in your Chrome side panel, with every metric from CPM to LTV and ready funnels for your business.</p>
+      </div>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-ltv">Add to Chrome — free</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../">Profit goal planner</a>
+        <a href="../roas-calculator/">ROAS calculator</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM calculator</a>
+        <a href="../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../cpa-calculator/">CPA calculator</a>
+        <a href="../cpl-calculator/">CPL calculator</a>
+        <a href="../cac-calculator/">CAC calculator</a>
+        <a href="../ltv-calculator/">LTV calculator</a>
+        <a href="../roi-calculator/">ROI calculator</a>
+        <a href="../cpc-calculator/">CPC calculator</a>
+        <a href="../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../assets/app.js';
+    mountCalculator(document.getElementById('calc'), {
+      fields: [
+        { key: 'aov', label: "Monthly revenue per customer", hint: "Average revenue from one customer in a month" },
+        { key: 'gross_margin', label: "Gross margin", hint: "Share of revenue left after cost of goods" },
+        { key: 'churn_rate', label: "Monthly churn", hint: "Share of customers lost each month" },
+        { key: 'ltv', label: "LTV", hint: "Gross profit from one customer over their lifetime" },
+        { heading: "Is acquisition worth it? (optional)" },
+        { key: 'cac', label: "CAC", hint: "What it costs to win one customer" },
+        { key: 'ltv_cac_ratio', label: "LTV : CAC" },
+        { key: 'cac_payback', label: "CAC payback (months)", hint: "CAC ÷ monthly gross profit per customer" }
+      ],
+      example: {aov: 50, gross_margin: 0.8, churn_rate: 0.05, cac: 200},
+      summary: (v) => {
+        if (v.ltv === undefined) return '';
+        let s = `LTV <strong>${fmt(v.ltv, 'currency')}</strong>`;
+        if (v.churn_rate) s += `: a customer stays about ${fmt(1 / v.churn_rate, 'float')} months and brings that much gross profit.`;
+        else s += '.';
+        if (v.ltv_cac_ratio !== undefined && v.cac_payback !== undefined) {
+          s += ` LTV is ${fmt(v.ltv_cac_ratio, 'float')}× CAC, and acquisition pays back in ${fmt(v.cac_payback, 'float')} months.`;
+        }
+        return s;
+      }
+    });
+  </script>
+</body>
+</html>

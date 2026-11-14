@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketing Metrics Calculator – Enter Any Metric, Get the Rest</title>
+  <meta name="description" content="Free marketing metrics calculator: enter the numbers you have, in any order, and the rest are calculated. CPM, CTR, CPC, conversion, CPA, ROAS, ROI and profit in one funnel.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/marketing-metrics-calculator/">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marketing Metrics Calculator – enter any metric, get the rest">
+  <meta property="og:description" content="Type the numbers you have in any order. CPM, CTR, CPC, CPA, ROAS, ROI and profit fill in. Free, in your browser.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/marketing-metrics-calculator/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Marketing Metrics Calculator",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/marketing-metrics-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "Calculates CPM, CTR, CPC, conversion rate, cost per order, ROAS, ROI and profit. Enter any metrics in any order and the rest are calculated.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What is a marketing metrics calculator?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A calculator that links advertising metrics through their formulas. You enter the numbers you know and it works out the others, such as CPC from spend and clicks, or ROAS from revenue and ad spend." } },
+      { "@type": "Question", "name": "Can I start from any metric?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Enter any numbers in any order. Each result that can be worked out shows up as “calculated”. You can type into a calculated field too, and the calculator changes the numbers that depend on it." } },
+      { "@type": "Question", "name": "How are CPM, CTR and CPC related?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CPC = CPM ÷ (CTR × 1,000). If CPM stays the same, a higher CTR lowers your cost per click." } },
+      { "@type": "Question", "name": "What if my numbers contradict each other?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The calculator tells you the numbers cannot all be true. Clear one of the fields you typed (×) and the rest are recalculated." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Calculators">
+        <a href="../roas-calculator/">ROAS</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM</a>
+        <a href="../ad-budget-calculator/">Ad budget</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-marketing-metrics">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>Marketing Metrics Calculator</h1>
+      <p class="lead">Type in the numbers you have, in any order. The calculator fills in every metric it can work out: CPM, CTR, CPC, conversion rate, cost per order, ROAS, ROI and profit. Type into a result and it works backwards.</p>
+    </section>
+
+    <div class="tool">
+      <div id="calc"></div>
+      <aside class="promo">
+        <img src="../assets/icon.png" alt="" width="44" height="44">
+        <h2>Build your own metrics calculator</h2>
+        <p>This page has a fixed set of metrics. Ad ROI Calculator for Chrome lets you choose the ones you use, and it stays in the browser side panel while you switch tabs.</p>
+        <ul>
+          <li>Pick the metrics for your own calculator</li>
+          <li>Ready funnels for e-commerce, leads and subscriptions</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-marketing-metrics">Add to Chrome — free</a>
+        <p class="fine">The free version sends no data anywhere.</p>
+      </aside>
+    </div>
+
+    <article class="prose">
+      <h2>How the metrics connect</h2>
+      <p>Advertising numbers are links in one chain. Each one is a simple formula based on its neighbours:</p>
+      <span class="formula">CPM = Ad spend ÷ Impressions × 1,000</span>
+      <span class="formula">CTR = Clicks ÷ Impressions &nbsp;·&nbsp; CPC = Ad spend ÷ Clicks</span>
+      <span class="formula">Conversion rate = Orders ÷ Clicks &nbsp;·&nbsp; Cost per order = Ad spend ÷ Orders</span>
+      <span class="formula">ROAS = Revenue ÷ Ad spend &nbsp;·&nbsp; ROI = (Gross profit − Ad spend) ÷ Ad spend</span>
+      <p>In the example: 3,000 spent buys 300,000 impressions (CPM 10). A CTR of 1% gives 3,000 clicks at a CPC of 1. A 2% conversion rate gives 60 orders at 50 each. At 120 per order, revenue is 7,200 and ROAS is 2.4. With a 50% margin, gross profit is 3,600, so you keep 600 after ad spend: an ROI of 20%.</p>
+
+      <h2>Try it backwards</h2>
+      <p>Click “Clear all”. Type 7,200 into Revenue and 2.4 into ROAS. Ad spend appears: 3,000. Now type your target profit and see what budget, traffic and conversion rate it takes. The same works from CPM and CTR to profit. You choose where to start.</p>
+
+      <h2>Want to pick your own metrics?</h2>
+      <p>This page shows a fixed set of metrics for an online store. Different businesses count different things. The <strong>Ad ROI Calculator</strong> extension for Chrome lets you build a calculator from the metrics you use, with ready funnels for e-commerce, lead generation and subscriptions. It stays open in the browser side panel while you switch tabs. The free version sends no data anywhere. PRO adds saved plans for every client, side-by-side comparison of two scenarios and copy to Google Sheets.</p>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>What is a marketing metrics calculator?</summary>
+          <p>A calculator that links advertising metrics through their formulas. You enter the numbers you know and it works out the others, such as CPC from spend and clicks, or ROAS from revenue and ad spend.</p></details>
+        <details><summary>Can I start from any metric?</summary>
+          <p>Yes. Enter any numbers in any order. Each result that can be worked out shows up as “calculated”. You can type into a calculated field too, and the calculator changes the numbers that depend on it.</p></details>
+        <details><summary>How are CPM, CTR and CPC related?</summary>
+          <p>CPC = CPM ÷ (CTR × 1,000). If CPM stays the same, a higher CTR lowers your cost per click.</p></details>
+        <details><summary>What if my numbers contradict each other?</summary>
+          <p>The calculator tells you the numbers cannot all be true. Clear one of the fields you typed (×) and the rest are recalculated.</p></details>
+      </div>
+
+      <h2>More calculators</h2>
+      <div class="related">
+        <a href="../roas-calculator/"><strong>ROAS calculator</strong><span>Return on ad spend and ACOS</span></a>
+        <a href="../cpa-calculator/"><strong>CPA calculator</strong><span>Cost per customer and break-even CPA</span></a>
+        <a href="../roi-calculator/"><strong>Marketing ROI calculator</strong><span>ROI, ROAS and profit after ads</span></a>
+        <a href="../cpm-calculator/"><strong>CPM calculator</strong><span>CPM, impressions, budget, CTR and CPC</span></a>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div>
+        <h2>Build the calculator you need, in your browser</h2>
+        <p>Get the same calculator in your Chrome side panel. Choose your own metrics, enter them in any order and play with scenarios.</p>
+      </div>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-marketing-metrics">Add to Chrome — free</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../">Profit goal planner</a>
+        <a href="../roas-calculator/">ROAS calculator</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM calculator</a>
+        <a href="../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../cpa-calculator/">CPA calculator</a>
+        <a href="../cpl-calculator/">CPL calculator</a>
+        <a href="../cac-calculator/">CAC calculator</a>
+        <a href="../ltv-calculator/">LTV calculator</a>
+        <a href="../roi-calculator/">ROI calculator</a>
+        <a href="../cpc-calculator/">CPC calculator</a>
+        <a href="../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../assets/app.js';
+    mountCalculator(document.getElementById('calc'), {
+      help: "Fill in what you know, in any order. Everything else is calculated. Type into a result too, and the calculator works backwards.",
+      fields: [
+        { heading: "Reach" },
+        { key: 'ad_spend', label: "Ad spend" },
+        { key: 'impressions', label: "Impressions" },
+        { key: 'cpm', label: "CPM", hint: "Cost per 1,000 impressions" },
+        { heading: "Clicks" },
+        { key: 'ctr', label: "CTR", hint: "Clicks ÷ impressions" },
+        { key: 'clicks', label: "Clicks" },
+        { key: 'cpc', label: "CPC", hint: "Ad spend ÷ clicks" },
+        { heading: "Orders" },
+        { key: 'cvr', label: "Conversion rate", hint: "Orders ÷ clicks" },
+        { key: 'purchases', label: "Orders" },
+        { key: 'cpo', label: "Cost per order", hint: "Ad spend ÷ orders" },
+        { heading: "Money" },
+        { key: 'aov', label: "Average order value" },
+        { key: 'revenue', label: "Revenue" },
+        { key: 'roas', label: "ROAS", hint: "Revenue ÷ ad spend" },
+        { key: 'gross_margin', label: "Gross margin" },
+        { key: 'gross_profit', label: "Gross profit" },
+        { key: 'net_profit', label: "Profit after ads", hint: "Gross profit − ad spend" },
+        { key: 'roi', label: "ROI", hint: "Profit after ads ÷ ad spend" }
+      ],
+      example: {ad_spend: 3000, impressions: 300000, ctr: 0.01, cvr: 0.02, aov: 120, gross_margin: 0.5},
+      summary: (v) => {
+        if (v.roas === undefined || v.net_profit === undefined) return '';
+        return v.net_profit >= 0
+          ? `ROAS <strong>${fmt(v.roas, 'float')}×</strong> and ROI ${fmt(v.roi, 'percent')}%: after ad spend you keep <strong>${fmt(v.net_profit, 'currency')}</strong>.`
+          : `ROAS <strong>${fmt(v.roas, 'float')}×</strong>: the ads lose <strong>${fmt(-v.net_profit, 'currency')}</strong>.`;
+      }
+    });
+  </script>
+</body>
+</html>

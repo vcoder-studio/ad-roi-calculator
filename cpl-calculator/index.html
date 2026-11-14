@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPL Calculator – Cost per Lead and Cost per Customer</title>
+  <meta name="description" content="Free CPL calculator: enter ad spend and leads to get cost per lead. Add your close rate to see what each paying customer really costs.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/cpl-calculator/">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CPL Calculator – cost per lead and cost per customer">
+  <meta property="og:description" content="Ad spend and leads in, CPL and cost per customer out. Free, in your browser.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/cpl-calculator/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "CPL Calculator",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/cpl-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "Calculates cost per lead (CPL), lead conversion rate, cost per customer and close rate from ad spend and leads.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do you calculate CPL?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Divide ad spend by the number of leads. 1,500 spent for 50 leads is a CPL of 30. You can also divide cost per click by the lead conversion rate." } },
+      { "@type": "Question", "name": "What is a good CPL?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It depends on what a customer is worth and how many leads close. The most you can pay per lead is gross profit per customer × close rate. A lower CPL with a much lower close rate can cost more per customer." } },
+      { "@type": "Question", "name": "What is the difference between CPL and CPA?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CPL is the cost of a lead, a contact who has not bought yet. CPA is the cost of a paying customer. CPA = CPL ÷ close rate." } },
+      { "@type": "Question", "name": "How can I lower my CPL?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CPL = CPC ÷ lead conversion rate. Pay less per click, or get more of the visitors to leave their contact: a shorter form, a clearer offer, a faster page." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Calculators">
+        <a href="../roas-calculator/">ROAS</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM</a>
+        <a href="../ad-budget-calculator/">Ad budget</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpl">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>CPL Calculator</h1>
+      <p class="lead">Enter ad spend and the number of leads to get your cost per lead. Add the share of leads that become customers to see what a paying customer costs.</p>
+    </section>
+
+    <div class="tool">
+      <div id="calc"></div>
+      <aside class="promo">
+        <img src="../assets/icon.png" alt="" width="44" height="44">
+        <h2>Check CPL without leaving your ad account</h2>
+        <p>Ad ROI Calculator for Chrome sits in the browser side panel. Copy numbers from your ad account or report. The panel stays open when you switch tabs.</p>
+        <ul>
+          <li>CPL, CPA, CAC, ROAS and more</li>
+          <li>Ready funnels for lead generation</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpl">Add to Chrome — free</a>
+        <p class="fine">The free version sends no data anywhere.</p>
+      </aside>
+    </div>
+
+    <article class="prose">
+      <h2>How to calculate CPL</h2>
+      <span class="formula">CPL = Ad spend ÷ Number of leads</span>
+      <p>If you spent 1,500 and got 50 leads, CPL = 1,500 ÷ 50 = <strong>30</strong>.</p>
+      <p>From the click side: if a click costs 1.50 and 5% of clicks leave their contact, CPL = CPC ÷ lead conversion rate = 1.50 ÷ 0.05 = 30.</p>
+
+      <h2>Why CPL alone can mislead</h2>
+      <p>A lead is not a sale. What you pay for a customer depends on how many leads close:</p>
+      <span class="formula">Cost per customer = CPL ÷ Close rate</span>
+      <p>With a CPL of 30 and a close rate of 20%, a customer costs 30 ÷ 0.2 = 150. Compare two channels. Channel A has a CPL of 20 but only 5% of leads close: 20 ÷ 0.05 = <strong>400</strong> per customer. Channel B has a CPL of 50, but 25% close: 50 ÷ 0.25 = <strong>200</strong> per customer. The “cheaper” channel is twice as expensive.</p>
+
+      <h2>What CPL can you afford?</h2>
+      <span class="formula">Maximum CPL = Gross profit per customer × Close rate</span>
+      <p>If a customer brings 300 in gross profit and 20% of leads close, you can pay up to 300 × 0.2 = 60 per lead before you lose money. Use the <a href="../cpa-calculator/">CPA calculator</a> for the customer side.</p>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>How do you calculate CPL?</summary>
+          <p>Divide ad spend by the number of leads. 1,500 spent for 50 leads is a CPL of 30. You can also divide cost per click by the lead conversion rate.</p></details>
+        <details><summary>What is a good CPL?</summary>
+          <p>It depends on what a customer is worth and how many leads close. The most you can pay per lead is gross profit per customer × close rate. A lower CPL with a much lower close rate can cost more per customer.</p></details>
+        <details><summary>What is the difference between CPL and CPA?</summary>
+          <p>CPL is the cost of a lead, a contact who has not bought yet. CPA is the cost of a paying customer. CPA = CPL ÷ close rate.</p></details>
+        <details><summary>How can I lower my CPL?</summary>
+          <p>CPL = CPC ÷ lead conversion rate. Pay less per click, or get more of the visitors to leave their contact: a shorter form, a clearer offer, a faster page.</p></details>
+      </div>
+
+      <h2>More calculators</h2>
+      <div class="related">
+        <a href="../cpa-calculator/"><strong>CPA calculator</strong><span>Cost per customer and break-even CPA</span></a>
+        <a href="../cac-calculator/"><strong>CAC calculator</strong><span>Acquisition cost, payback and LTV:CAC</span></a>
+        <a href="../cpc-calculator/"><strong>CPC calculator</strong><span>Cost per click, CTR and cost per order</span></a>
+        <a href="../ad-budget-calculator/"><strong>Ad budget calculator</strong><span>How much to spend for a sales or leads goal</span></a>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div>
+        <h2>Your CPL, one click away in every tab</h2>
+        <p>Get the same calculator in your Chrome side panel, with lead funnels, every metric from CPM to LTV and plans you can save per client.</p>
+      </div>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpl">Add to Chrome — free</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../">Profit goal planner</a>
+        <a href="../roas-calculator/">ROAS calculator</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM calculator</a>
+        <a href="../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../cpa-calculator/">CPA calculator</a>
+        <a href="../cpl-calculator/">CPL calculator</a>
+        <a href="../cac-calculator/">CAC calculator</a>
+        <a href="../ltv-calculator/">LTV calculator</a>
+        <a href="../roi-calculator/">ROI calculator</a>
+        <a href="../cpc-calculator/">CPC calculator</a>
+        <a href="../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../assets/app.js';
+    mountCalculator(document.getElementById('calc'), {
+      fields: [
+        { key: 'ad_spend', label: "Ad spend" },
+        { key: 'clicks', label: "Clicks" },
+        { key: 'cpc', label: "CPC", hint: "Ad spend ÷ clicks" },
+        { key: 'cvr_lead', label: "Lead conversion rate", hint: "Leads ÷ clicks" },
+        { key: 'leads', label: "Leads" },
+        { key: 'cpl', label: "CPL", hint: "Ad spend ÷ leads" },
+        { heading: "From leads to customers (optional)" },
+        { key: 'close_rate', label: "Close rate", hint: "Share of leads that become customers" },
+        { key: 'purchases', label: "Customers" },
+        { key: 'cpa', label: "Cost per customer", hint: "CPL ÷ close rate" }
+      ],
+      example: {ad_spend: 1500, clicks: 1000, leads: 50, close_rate: 0.2},
+      summary: (v) => {
+        if (v.cpl === undefined) return '';
+        let s = `CPL <strong>${fmt(v.cpl, 'currency')}</strong>: each lead cost ${fmt(v.cpl, 'currency')} in ads.`;
+        if (v.cpa !== undefined && v.close_rate !== undefined) {
+          s += ` With a close rate of ${fmt(v.close_rate, 'percent')}%, each paying customer costs <strong>${fmt(v.cpa, 'currency')}</strong>.`;
+        }
+        return s;
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAC Calculator – Customer Acquisition Cost, Payback and LTV:CAC</title>
+  <meta name="description" content="Free CAC calculator: enter acquisition spend and new customers to get customer acquisition cost. Add margin and churn to see payback and LTV:CAC.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/cac-calculator/">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CAC Calculator – customer acquisition cost and payback">
+  <meta property="og:description" content="Spend and new customers in, CAC, payback and LTV:CAC out. Free, in your browser.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/cac-calculator/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "CAC Calculator",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/cac-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "Calculates customer acquisition cost (CAC), CAC payback in months, LTV and LTV to CAC ratio from acquisition spend and new customers.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do you calculate CAC?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Divide what you spent to win customers by the number of new customers. 10,000 spent for 50 customers is a CAC of 200." } },
+      { "@type": "Question", "name": "What should be included in customer acquisition cost?",
+        "acceptedAnswer": { "@type": "Answer", "text": "At minimum, ad spend. A fuller count adds agency fees, tools and the pay of people in sales and marketing. Choose one definition and keep it the same over time." } },
+      { "@type": "Question", "name": "What is the difference between CAC and CPA?",
+        "acceptedAnswer": { "@type": "Answer", "text": "They are close. CPA usually means the cost of one conversion in an ad platform, counted from ad spend. CAC is the cost of winning a customer, and often includes more than ad spend." } },
+      { "@type": "Question", "name": "How do I calculate CAC payback?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Divide CAC by the monthly gross profit from one customer. A CAC of 200 and 30 of gross profit a month pays back in about 6.7 months." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Calculators">
+        <a href="../roas-calculator/">ROAS</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM</a>
+        <a href="../ad-budget-calculator/">Ad budget</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cac">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>CAC Calculator</h1>
+      <p class="lead">Enter what you spent to win customers and how many you won. Add monthly revenue per customer, margin and churn to see how fast the cost pays back.</p>
+    </section>
+
+    <div class="tool">
+      <div id="calc"></div>
+      <aside class="promo">
+        <img src="../assets/icon.png" alt="" width="44" height="44">
+        <h2>Check CAC without leaving your ad account</h2>
+        <p>Ad ROI Calculator for Chrome sits in the browser side panel. Copy numbers from your ad account or report. The panel stays open when you switch tabs.</p>
+        <ul>
+          <li>CAC, payback, LTV and churn</li>
+          <li>Ready funnels for subscriptions</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cac">Add to Chrome — free</a>
+        <p class="fine">The free version sends no data anywhere.</p>
+      </aside>
+    </div>
+
+    <article class="prose">
+      <h2>How to calculate CAC</h2>
+      <span class="formula">CAC = Acquisition spend ÷ Number of new customers</span>
+      <p>If you spent 10,000 and won 50 new customers, CAC = 10,000 ÷ 50 = <strong>200</strong>.</p>
+
+      <h2>What to include in the spend</h2>
+      <p>The simplest version counts only ad spend. A fuller version adds everything it takes to win customers: agency fees, tools, and the salaries of people in sales and marketing. Pick one definition and keep it the same from month to month, or the trend will mislead you. The number is only useful when you compare it with something. Count the same costs on both sides.</p>
+
+      <h2>Payback: when do you get the money back?</h2>
+      <span class="formula">CAC payback (months) = CAC ÷ Monthly gross profit per customer</span>
+      <p>A customer who pays 40 a month at a 75% gross margin brings 40 × 0.75 = 30 of gross profit a month. With a CAC of 200, payback is 200 ÷ 30 ≈ <strong>6.7 months</strong>. Until then, the money is tied up.</p>
+
+      <h2>CAC against LTV</h2>
+      <p>With 6% monthly churn, LTV = 30 ÷ 0.06 = 500, which is 2.5 times CAC. Raising the margin, cutting churn or lowering CAC all improve the ratio. Run the numbers in the <a href="../ltv-calculator/">LTV calculator</a>.</p>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>How do you calculate CAC?</summary>
+          <p>Divide what you spent to win customers by the number of new customers. 10,000 spent for 50 customers is a CAC of 200.</p></details>
+        <details><summary>What should be included in customer acquisition cost?</summary>
+          <p>At minimum, ad spend. A fuller count adds agency fees, tools and the pay of people in sales and marketing. Choose one definition and keep it the same over time.</p></details>
+        <details><summary>What is the difference between CAC and CPA?</summary>
+          <p>They are close. CPA usually means the cost of one conversion in an ad platform, counted from ad spend. CAC is the cost of winning a customer, and often includes more than ad spend.</p></details>
+        <details><summary>How do I calculate CAC payback?</summary>
+          <p>Divide CAC by the monthly gross profit from one customer. A CAC of 200 and 30 of gross profit a month pays back in about 6.7 months.</p></details>
+      </div>
+
+      <h2>More calculators</h2>
+      <div class="related">
+        <a href="../ltv-calculator/"><strong>LTV calculator</strong><span>Lifetime value, LTV:CAC and payback</span></a>
+        <a href="../cpa-calculator/"><strong>CPA calculator</strong><span>Cost per customer and break-even CPA</span></a>
+        <a href="../cpl-calculator/"><strong>CPL calculator</strong><span>Cost per lead and per customer</span></a>
+        <a href="../roi-calculator/"><strong>Marketing ROI calculator</strong><span>ROI, ROAS and profit after ads</span></a>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div>
+        <h2>Your CAC, one click away in every tab</h2>
+        <p>Get the same calculator in your Chrome side panel, with every metric from CPM to LTV and ready funnels for your business.</p>
+      </div>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cac">Add to Chrome — free</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../">Profit goal planner</a>
+        <a href="../roas-calculator/">ROAS calculator</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM calculator</a>
+        <a href="../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../cpa-calculator/">CPA calculator</a>
+        <a href="../cpl-calculator/">CPL calculator</a>
+        <a href="../cac-calculator/">CAC calculator</a>
+        <a href="../ltv-calculator/">LTV calculator</a>
+        <a href="../roi-calculator/">ROI calculator</a>
+        <a href="../cpc-calculator/">CPC calculator</a>
+        <a href="../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../assets/app.js';
+    mountCalculator(document.getElementById('calc'), {
+      fields: [
+        { key: 'ad_spend', label: "Acquisition spend", hint: "Ad spend, plus any other sales and marketing cost you count" },
+        { key: 'purchases', label: "New customers" },
+        { key: 'cac', label: "CAC", hint: "Spend ÷ new customers" },
+        { heading: "Does it pay back? (optional)" },
+        { key: 'aov', label: "Monthly revenue per customer" },
+        { key: 'gross_margin', label: "Gross margin", hint: "Share of revenue left after cost of goods" },
+        { key: 'cac_payback', label: "CAC payback (months)", hint: "CAC ÷ monthly gross profit per customer" },
+        { key: 'churn_rate', label: "Monthly churn", hint: "Share of customers lost each month" },
+        { key: 'ltv', label: "LTV" },
+        { key: 'ltv_cac_ratio', label: "LTV : CAC" }
+      ],
+      example: {ad_spend: 10000, purchases: 50, aov: 40, gross_margin: 0.75, churn_rate: 0.06},
+      summary: (v) => {
+        if (v.cac === undefined) return '';
+        let s = `CAC <strong>${fmt(v.cac, 'currency')}</strong>: each new customer cost ${fmt(v.cac, 'currency')} to win.`;
+        if (v.cac_payback !== undefined) s += ` It pays back in ${fmt(v.cac_payback, 'float')} months.`;
+        if (v.ltv_cac_ratio !== undefined) s += ` LTV is ${fmt(v.ltv_cac_ratio, 'float')}× CAC.`;
+        return s;
+      }
+    });
+  </script>
+</body>
+</html>

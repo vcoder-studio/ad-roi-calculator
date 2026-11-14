@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketing ROI Calculator – ROI, ROMI, ROAS and Profit</title>
+  <meta name="description" content="Free marketing ROI calculator: enter ad spend, revenue and gross margin to get ROI, ROAS and profit after ads.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/roi-calculator/">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marketing ROI Calculator – ROI, ROAS and profit after ads">
+  <meta property="og:description" content="Ad spend, revenue and margin in, ROI, ROAS and profit out. Free, in your browser.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/roi-calculator/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Marketing ROI Calculator",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/roi-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "Calculates marketing ROI (ROMI), ROAS, POAS, gross profit and profit after ads from ad spend, revenue and gross margin.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do you calculate marketing ROI?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Take gross profit from the campaign, subtract ad spend, and divide by ad spend. A gross profit of 8,000 on 5,000 of ad spend is (8,000 − 5,000) ÷ 5,000 = 60%." } },
+      { "@type": "Question", "name": "What is a good marketing ROI?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Any ROI above zero means the ads earned back their cost and made a profit. How good it is depends on your alternatives, the time it takes and how steady the result is." } },
+      { "@type": "Question", "name": "What is the difference between ROI and ROMI?",
+        "acceptedAnswer": { "@type": "Answer", "text": "In this calculator they are the same thing: profit after ad spend divided by ad spend. ROMI is the term used more often for marketing spend." } },
+      { "@type": "Question", "name": "What is the difference between ROI and ROAS?",
+        "acceptedAnswer": { "@type": "Answer", "text": "ROAS is revenue divided by ad spend. ROI uses profit instead of revenue. A campaign with a ROAS of 2 loses money if the gross margin is below 50%." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Calculators">
+        <a href="../roas-calculator/">ROAS</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM</a>
+        <a href="../ad-budget-calculator/">Ad budget</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-roi">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>Marketing ROI Calculator</h1>
+      <p class="lead">Enter ad spend, revenue and gross margin to get your marketing ROI, ROAS and profit after ads. Type a target ROI and see the revenue it takes.</p>
+    </section>
+
+    <div class="tool">
+      <div id="calc"></div>
+      <aside class="promo">
+        <img src="../assets/icon.png" alt="" width="44" height="44">
+        <h2>Check ROI without leaving your ad account</h2>
+        <p>Ad ROI Calculator for Chrome sits in the browser side panel. Copy numbers from your ad account or report. The panel stays open when you switch tabs.</p>
+        <ul>
+          <li>ROI, ROMI, ROAS, POAS and more</li>
+          <li>Build your own calculator from the metrics you use</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-roi">Add to Chrome — free</a>
+        <p class="fine">The free version sends no data anywhere.</p>
+      </aside>
+    </div>
+
+    <article class="prose">
+      <h2>How to calculate marketing ROI</h2>
+      <span class="formula">ROI = (Gross profit − Ad spend) ÷ Ad spend × 100%</span>
+      <p>Say you spent 5,000 on ads and they brought 20,000 in revenue at a 40% gross margin. Gross profit is 20,000 × 0.4 = 8,000. Profit after ads is 8,000 − 5,000 = 3,000. ROI = 3,000 ÷ 5,000 = <strong>60%</strong>: every 1 spent on ads came back with 0.60 of profit on top.</p>
+      <p>A negative ROI means the ads cost more than the profit they brought. With a gross profit of 4,000 on the same spend, ROI would be (4,000 − 5,000) ÷ 5,000 = −20%.</p>
+
+      <h2>ROI vs ROAS</h2>
+      <table>
+        <thead><tr><th>Metric</th><th>Formula</th><th>Example above</th></tr></thead>
+        <tbody>
+          <tr><td>ROI / ROMI</td><td>(Gross profit − ad spend) ÷ ad spend</td><td class="num">60%</td></tr>
+          <tr><td><a href="../roas-calculator/">ROAS</a></td><td>Revenue ÷ ad spend</td><td class="num">4×</td></tr>
+          <tr><td>POAS</td><td>Gross profit ÷ ad spend</td><td class="num">1.6×</td></tr>
+        </tbody>
+      </table>
+      <p>ROAS ignores what your goods cost, so it can look healthy while the campaign loses money. ROI is built on profit. Read more in the <a href="../break-even-roas-calculator/">break-even ROAS calculator</a>.</p>
+
+      <h2>A common shortcut that overstates ROI</h2>
+      <p>Some people calculate ROI as (revenue − spend) ÷ spend. On the numbers above that gives (20,000 − 5,000) ÷ 5,000 = 300%. It treats revenue as if it were profit. Use gross profit, as above, unless you have a reason not to.</p>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>How do you calculate marketing ROI?</summary>
+          <p>Take gross profit from the campaign, subtract ad spend, and divide by ad spend. A gross profit of 8,000 on 5,000 of ad spend is (8,000 − 5,000) ÷ 5,000 = 60%.</p></details>
+        <details><summary>What is a good marketing ROI?</summary>
+          <p>Any ROI above zero means the ads earned back their cost and made a profit. How good it is depends on your alternatives, the time it takes and how steady the result is.</p></details>
+        <details><summary>What is the difference between ROI and ROMI?</summary>
+          <p>In this calculator they are the same thing: profit after ad spend divided by ad spend. ROMI is the term used more often for marketing spend.</p></details>
+        <details><summary>What is the difference between ROI and ROAS?</summary>
+          <p>ROAS is revenue divided by ad spend. ROI uses profit instead of revenue. A campaign with a ROAS of 2 loses money if the gross margin is below 50%.</p></details>
+      </div>
+
+      <h2>More calculators</h2>
+      <div class="related">
+        <a href="../roas-calculator/"><strong>ROAS calculator</strong><span>Return on ad spend and ACOS</span></a>
+        <a href="../break-even-roas-calculator/"><strong>Break-even ROAS</strong><span>The ROAS below which ads lose money</span></a>
+        <a href="../ltv-calculator/"><strong>LTV calculator</strong><span>Lifetime value, LTV:CAC and payback</span></a>
+        <a href="../marketing-metrics-calculator/"><strong>Marketing metrics calculator</strong><span>Any metric in any order</span></a>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div>
+        <h2>Your ROI, one click away in every tab</h2>
+        <p>Get the same calculator in your Chrome side panel, with every metric from CPM to LTV and ready funnels for your business.</p>
+      </div>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-roi">Add to Chrome — free</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../">Profit goal planner</a>
+        <a href="../roas-calculator/">ROAS calculator</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM calculator</a>
+        <a href="../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../cpa-calculator/">CPA calculator</a>
+        <a href="../cpl-calculator/">CPL calculator</a>
+        <a href="../cac-calculator/">CAC calculator</a>
+        <a href="../ltv-calculator/">LTV calculator</a>
+        <a href="../roi-calculator/">ROI calculator</a>
+        <a href="../cpc-calculator/">CPC calculator</a>
+        <a href="../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../assets/app.js';
+    mountCalculator(document.getElementById('calc'), {
+      fields: [
+        { key: 'ad_spend', label: "Ad spend" },
+        { key: 'revenue', label: "Revenue from ads" },
+        { key: 'gross_margin', label: "Gross margin", hint: "Share of revenue left after cost of goods" },
+        { key: 'gross_profit', label: "Gross profit", hint: "Revenue × gross margin" },
+        { key: 'net_profit', label: "Profit after ads", hint: "Gross profit − ad spend" },
+        { key: 'roi', label: "ROI / ROMI", hint: "Profit after ads ÷ ad spend" },
+        { heading: "Related ratios" },
+        { key: 'roas', label: "ROAS", hint: "Revenue ÷ ad spend" },
+        { key: 'poas', label: "POAS", hint: "Gross profit ÷ ad spend" }
+      ],
+      example: {ad_spend: 5000, revenue: 20000, gross_margin: 0.4},
+      summary: (v) => {
+        if (v.roi === undefined) return '';
+        let s = `ROI <strong>${fmt(v.roi, 'percent')}%</strong>`;
+        if (v.net_profit !== undefined) {
+          s += v.net_profit >= 0
+            ? `: after ad spend you keep ${fmt(v.net_profit, 'currency')} of profit.`
+            : `: the ads lose ${fmt(-v.net_profit, 'currency')}.`;
+        } else s += '.';
+        return s;
+      }
+    });
+  </script>
+</body>
+</html>

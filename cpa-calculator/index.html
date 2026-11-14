@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPA Calculator – Cost per Acquisition, Break-Even CPA and Profit</title>
+  <meta name="description" content="Free CPA calculator: enter ad spend and customers to get cost per acquisition. Add order value and margin to see your break-even CPA and whether ads are profitable.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/cpa-calculator/">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CPA Calculator – cost per acquisition and break-even CPA">
+  <meta property="og:description" content="Ad spend and customers in, CPA and break-even CPA out. Free, in your browser.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/cpa-calculator/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "CPA Calculator",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/cpa-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "Calculates cost per acquisition (CPA), break-even CPA, cost per click, conversion rate and profit from ad spend and customers.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do you calculate CPA?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Divide ad spend by the number of customers. 2,000 spent for 80 customers is a CPA of 25. You can also divide cost per click by conversion rate." } },
+      { "@type": "Question", "name": "What is a good CPA?",
+        "acceptedAnswer": { "@type": "Answer", "text": "There is no single good number. A CPA is good when it is below your break-even CPA, which is average order value × gross margin. With a 60 order and a 50% margin, that is 30." } },
+      { "@type": "Question", "name": "What is the difference between CPA and CPL?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CPL is the cost of a lead, a contact who has not bought yet. CPA is the cost of a paying customer. CPA = CPL ÷ the share of leads that become customers." } },
+      { "@type": "Question", "name": "How can I lower my CPA?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CPA = CPC ÷ conversion rate, so there are two levers: pay less per click or convert more of the clicks. Doubling the conversion rate cuts CPA in half, the same as halving the cost per click." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Calculators">
+        <a href="../roas-calculator/">ROAS</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM</a>
+        <a href="../ad-budget-calculator/">Ad budget</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpa">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>CPA Calculator</h1>
+      <p class="lead">Enter ad spend and the number of customers to get your cost per acquisition. Add average order value and gross margin to see the most you can pay for a customer and still make a profit.</p>
+    </section>
+
+    <div class="tool">
+      <div id="calc"></div>
+      <aside class="promo">
+        <img src="../assets/icon.png" alt="" width="44" height="44">
+        <h2>Check CPA without leaving your ad account</h2>
+        <p>Ad ROI Calculator for Chrome sits in the browser side panel. Copy numbers from your ad account or report. The panel stays open when you switch tabs.</p>
+        <ul>
+          <li>CPA, CPL, CAC, ROAS and more</li>
+          <li>Build your own calculator from the metrics you use</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpa">Add to Chrome — free</a>
+        <p class="fine">The free version sends no data anywhere.</p>
+      </aside>
+    </div>
+
+    <article class="prose">
+      <h2>How to calculate CPA</h2>
+      <span class="formula">CPA = Ad spend ÷ Number of customers</span>
+      <p>If you spent 2,000 and got 80 customers, CPA = 2,000 ÷ 80 = <strong>25</strong>. Each customer cost 25 in advertising.</p>
+      <p>You can also get there from the click. If a click costs 0.50 and 2% of clicks turn into customers, CPA = CPC ÷ conversion rate = 0.50 ÷ 0.02 = 25. The same number, seen from the other side.</p>
+
+      <h2>What CPA can you afford?</h2>
+      <p>A low CPA is not automatically good. What matters is what a customer brings in. The most you can pay per customer on the first order is your <strong>break-even CPA</strong>:</p>
+      <span class="formula">Break-even CPA = Average order value × Gross margin</span>
+      <p>With an order value of 60 and a gross margin of 50%, break-even CPA is 60 × 0.5 = 30. A CPA of 25 leaves 5 of profit per customer, which is 80 × 5 = 400 in total. A CPA of 35 would lose 5 on every customer.</p>
+      <p>This looks at the first order only. If customers come back, you can afford a higher CPA. See the <a href="../ltv-calculator/">LTV calculator</a>.</p>
+
+      <h2>CPA, CPL and CAC: what’s the difference?</h2>
+      <table>
+        <thead><tr><th>Metric</th><th>Formula</th><th>Counts</th></tr></thead>
+        <tbody>
+          <tr><td>CPA</td><td>Ad spend ÷ customers</td><td>Paying customers (platforms often use it for any conversion you set up)</td></tr>
+          <tr><td><a href="../cpl-calculator/">CPL</a></td><td>Ad spend ÷ leads</td><td>Contacts, before they buy</td></tr>
+          <tr><td><a href="../cac-calculator/">CAC</a></td><td>Acquisition cost ÷ new customers</td><td>Customers, with other sales and marketing costs if you include them</td></tr>
+        </tbody>
+      </table>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>How do you calculate CPA?</summary>
+          <p>Divide ad spend by the number of customers. 2,000 spent for 80 customers is a CPA of 25. You can also divide cost per click by conversion rate.</p></details>
+        <details><summary>What is a good CPA?</summary>
+          <p>There is no single good number. A CPA is good when it is below your break-even CPA, which is average order value × gross margin. With a 60 order and a 50% margin, that is 30.</p></details>
+        <details><summary>What is the difference between CPA and CPL?</summary>
+          <p>CPL is the cost of a lead, a contact who has not bought yet. CPA is the cost of a paying customer. CPA = CPL ÷ the share of leads that become customers.</p></details>
+        <details><summary>How can I lower my CPA?</summary>
+          <p>CPA = CPC ÷ conversion rate, so there are two levers: pay less per click or convert more of the clicks. Doubling the conversion rate cuts CPA in half, the same as halving the cost per click.</p></details>
+      </div>
+
+      <h2>More calculators</h2>
+      <div class="related">
+        <a href="../cpl-calculator/"><strong>CPL calculator</strong><span>Cost per lead and per customer</span></a>
+        <a href="../cac-calculator/"><strong>CAC calculator</strong><span>Acquisition cost, payback and LTV:CAC</span></a>
+        <a href="../roas-calculator/"><strong>ROAS calculator</strong><span>Return on ad spend and ACOS</span></a>
+        <a href="../conversion-rate-calculator/"><strong>Conversion rate calculator</strong><span>Click-to-order and funnel steps</span></a>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div>
+        <h2>Your CPA, one click away in every tab</h2>
+        <p>Get the same calculator in your Chrome side panel, with every metric from CPM to LTV and ready funnels for your business.</p>
+      </div>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpa">Add to Chrome — free</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../">Profit goal planner</a>
+        <a href="../roas-calculator/">ROAS calculator</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM calculator</a>
+        <a href="../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../cpa-calculator/">CPA calculator</a>
+        <a href="../cpl-calculator/">CPL calculator</a>
+        <a href="../cac-calculator/">CAC calculator</a>
+        <a href="../ltv-calculator/">LTV calculator</a>
+        <a href="../roi-calculator/">ROI calculator</a>
+        <a href="../cpc-calculator/">CPC calculator</a>
+        <a href="../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../assets/app.js';
+    mountCalculator(document.getElementById('calc'), {
+      fields: [
+        { key: 'ad_spend', label: "Ad spend" },
+        { key: 'clicks', label: "Clicks" },
+        { key: 'cpc', label: "CPC", hint: "Ad spend ÷ clicks" },
+        { key: 'cvr', label: "Conversion rate", hint: "Customers ÷ clicks" },
+        { key: 'purchases', label: "Customers", hint: "Paying customers or orders" },
+        { key: 'cpa', label: "CPA", hint: "Ad spend ÷ customers" },
+        { heading: "What is a customer worth? (optional)" },
+        { key: 'aov', label: "Average order value" },
+        { key: 'gross_margin', label: "Gross margin", hint: "Share of revenue left after cost of goods" },
+        { key: 'revenue', label: "Revenue from ads" },
+        { key: 'net_profit', label: "Profit after ads", hint: "Gross profit − ad spend" }
+      ],
+      example: {ad_spend: 2000, clicks: 4000, purchases: 80, aov: 60, gross_margin: 0.5},
+      summary: (v) => {
+        if (v.cpa === undefined) return '';
+        let s = `CPA <strong>${fmt(v.cpa, 'currency')}</strong>: each customer cost ${fmt(v.cpa, 'currency')} in ads.`;
+        if (v.aov !== undefined && v.gross_margin !== undefined) {
+          const be = v.aov * v.gross_margin;
+          s += v.cpa <= be
+            ? ` You can pay up to ${fmt(be, 'currency')} per customer (order value × gross margin) before ads lose money, so this CPA is profitable.`
+            : ` You can pay up to ${fmt(be, 'currency')} per customer (order value × gross margin) before ads lose money, so this CPA is too high.`;
+        }
+        return s;
+      }
+    });
+  </script>
+</body>
+</html>

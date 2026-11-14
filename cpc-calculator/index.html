@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPC Calculator – Cost per Click, CTR and Cost per Order</title>
+  <meta name="description" content="Free CPC calculator: enter ad spend and clicks to get cost per click. Add impressions and conversion rate to see CTR, CPM and cost per order.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/cpc-calculator/">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CPC Calculator – cost per click, CTR and cost per order">
+  <meta property="og:description" content="Ad spend and clicks in, CPC, CTR and cost per order out. Free, in your browser.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/cpc-calculator/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "CPC Calculator",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/cpc-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "Calculates cost per click (CPC), CTR, CPM, conversion rate and cost per order from ad spend, clicks and impressions.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do you calculate CPC?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Divide ad spend by the number of clicks. 500 spent for 2,000 clicks is a CPC of 0.25." } },
+      { "@type": "Question", "name": "What is a good CPC?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It varies with platform, industry and how competitive the audience or keyword is. Compare CPC with what an order is worth, not with someone else’s average: CPC ÷ conversion rate gives your cost per order." } },
+      { "@type": "Question", "name": "What is the difference between CPC and CPM?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CPM is the price of 1,000 impressions, CPC is the price of one click. They connect through CTR: CPC = CPM ÷ (CTR × 1,000)." } },
+      { "@type": "Question", "name": "How can I lower my CPC?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Raise CTR with a more relevant ad or audience, or improve how the platform scores your ads. Then check conversion rate: a lower CPC only helps if the clicks still turn into orders." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Calculators">
+        <a href="../roas-calculator/">ROAS</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM</a>
+        <a href="../ad-budget-calculator/">Ad budget</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpc">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>CPC Calculator</h1>
+      <p class="lead">Enter ad spend and clicks to get your cost per click. Add impressions to see CTR and CPM, and conversion rate to see what an order costs.</p>
+    </section>
+
+    <div class="tool">
+      <div id="calc"></div>
+      <aside class="promo">
+        <img src="../assets/icon.png" alt="" width="44" height="44">
+        <h2>Check CPC without leaving your ad account</h2>
+        <p>Ad ROI Calculator for Chrome sits in the browser side panel. Copy numbers from your ad account or report. The panel stays open when you switch tabs.</p>
+        <ul>
+          <li>CPC, CTR, CPM, CPA and more</li>
+          <li>Build your own calculator from the metrics you use</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpc">Add to Chrome — free</a>
+        <p class="fine">The free version sends no data anywhere.</p>
+      </aside>
+    </div>
+
+    <article class="prose">
+      <h2>How to calculate CPC</h2>
+      <span class="formula">CPC = Ad spend ÷ Clicks</span>
+      <p>If you spent 500 and got 2,000 clicks, CPC = 500 ÷ 2,000 = <strong>0.25</strong>.</p>
+
+      <h2>CPC, CPM and CTR are linked</h2>
+      <span class="formula">CPC = CPM ÷ (CTR × 1,000)</span>
+      <p>With 100,000 impressions the same 500 gives a CPM of 5 and a CTR of 2%. Check: 5 ÷ (0.02 × 1,000) = 0.25. When CPM is fixed, a higher CTR lowers your CPC. That is why a sharper ad often cuts costs without touching the bid. The <a href="../cpm-calculator/">CPM calculator</a> works the other way round.</p>
+
+      <h2>A cheap click is not always a good click</h2>
+      <span class="formula">Cost per order = CPC ÷ Conversion rate</span>
+      <p>With a conversion rate of 3%, a click that costs 0.25 means an order costs 0.25 ÷ 0.03 ≈ 8.33. Now compare two traffic sources. Source A: CPC 0.25 and 1% conversion gives 25 per order. Source B: CPC 1.00 and 8% conversion gives 12.50 per order. The click that costs four times as much is half the price per order.</p>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>How do you calculate CPC?</summary>
+          <p>Divide ad spend by the number of clicks. 500 spent for 2,000 clicks is a CPC of 0.25.</p></details>
+        <details><summary>What is a good CPC?</summary>
+          <p>It varies with platform, industry and how competitive the audience or keyword is. Compare CPC with what an order is worth, not with someone else’s average: CPC ÷ conversion rate gives your cost per order.</p></details>
+        <details><summary>What is the difference between CPC and CPM?</summary>
+          <p>CPM is the price of 1,000 impressions, CPC is the price of one click. They connect through CTR: CPC = CPM ÷ (CTR × 1,000).</p></details>
+        <details><summary>How can I lower my CPC?</summary>
+          <p>Raise CTR with a more relevant ad or audience, or improve how the platform scores your ads. Then check conversion rate: a lower CPC only helps if the clicks still turn into orders.</p></details>
+      </div>
+
+      <h2>More calculators</h2>
+      <div class="related">
+        <a href="../cpm-calculator/"><strong>CPM calculator</strong><span>CPM, impressions, budget, CTR and CPC</span></a>
+        <a href="../cpa-calculator/"><strong>CPA calculator</strong><span>Cost per customer and break-even CPA</span></a>
+        <a href="../conversion-rate-calculator/"><strong>Conversion rate calculator</strong><span>Click-to-order and funnel steps</span></a>
+        <a href="../ad-budget-calculator/"><strong>Ad budget calculator</strong><span>How much to spend for a sales or leads goal</span></a>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div>
+        <h2>Your CPC, one click away in every tab</h2>
+        <p>Get the same calculator in your Chrome side panel, with every metric from CPM to LTV and ready funnels for your business.</p>
+      </div>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-cpc">Add to Chrome — free</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../">Profit goal planner</a>
+        <a href="../roas-calculator/">ROAS calculator</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM calculator</a>
+        <a href="../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../cpa-calculator/">CPA calculator</a>
+        <a href="../cpl-calculator/">CPL calculator</a>
+        <a href="../cac-calculator/">CAC calculator</a>
+        <a href="../ltv-calculator/">LTV calculator</a>
+        <a href="../roi-calculator/">ROI calculator</a>
+        <a href="../cpc-calculator/">CPC calculator</a>
+        <a href="../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../assets/app.js';
+    mountCalculator(document.getElementById('calc'), {
+      fields: [
+        { key: 'ad_spend', label: "Ad spend" },
+        { key: 'clicks', label: "Clicks" },
+        { key: 'cpc', label: "CPC", hint: "Ad spend ÷ clicks" },
+        { heading: "Reach (optional)" },
+        { key: 'impressions', label: "Impressions" },
+        { key: 'ctr', label: "CTR", hint: "Clicks ÷ impressions" },
+        { key: 'cpm', label: "CPM", hint: "Cost per 1,000 impressions" },
+        { heading: "After the click (optional)" },
+        { key: 'cvr', label: "Conversion rate", hint: "Orders ÷ clicks" },
+        { key: 'purchases', label: "Orders" },
+        { key: 'cpo', label: "Cost per order", hint: "CPC ÷ conversion rate" }
+      ],
+      example: {ad_spend: 500, clicks: 2000, impressions: 100000, cvr: 0.03},
+      summary: (v) => {
+        if (v.cpc === undefined) return '';
+        let s = `CPC <strong>${fmt(v.cpc, 'currency')}</strong>: each click cost ${fmt(v.cpc, 'currency')}.`;
+        if (v.cpo !== undefined && v.cvr !== undefined) {
+          s += ` At a conversion rate of ${fmt(v.cvr, 'percent')}%, each order costs <strong>${fmt(v.cpo, 'currency')}</strong>.`;
+        }
+        return s;
+      }
+    });
+  </script>
+</body>
+</html>

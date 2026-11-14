@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conversion Rate Calculator – Click-to-Order and Funnel Steps</title>
+  <meta name="description" content="Free conversion rate calculator: enter visitors and orders to get conversion rate. Add cart and checkout steps to see where the funnel leaks.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/conversion-rate-calculator/">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Conversion Rate Calculator – click-to-order and funnel steps">
+  <meta property="og:description" content="Visitors and orders in, conversion rate and funnel steps out. Free, in your browser.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/conversion-rate-calculator/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Conversion Rate Calculator",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/conversion-rate-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "Calculates conversion rate from clicks to orders and shows add-to-cart and checkout rates for each funnel step.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do you calculate conversion rate?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Divide the number of orders (or leads, or sign-ups) by the number of visitors, then multiply by 100. 100 orders from 5,000 visitors is a conversion rate of 2%." } },
+      { "@type": "Question", "name": "What is a good conversion rate?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It varies widely with industry, product price, device and traffic source, so a single benchmark misleads. Track your own rate over time, and compare the steps of your funnel against each other." } },
+      { "@type": "Question", "name": "What counts as a visitor?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use the same definition every time. This calculator counts clicks from ads. Analytics tools often count sessions or users, so numbers from different tools will not match exactly." } },
+      { "@type": "Question", "name": "How does conversion rate affect ad cost?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Cost per order = CPC ÷ conversion rate. At a fixed CPC, doubling the conversion rate halves the cost of an order." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Calculators">
+        <a href="../roas-calculator/">ROAS</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM</a>
+        <a href="../ad-budget-calculator/">Ad budget</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-conversion-rate">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>Conversion Rate Calculator</h1>
+      <p class="lead">Enter visitors and orders to get your conversion rate. Add add-to-cart and checkout counts to see how many people drop out at each step.</p>
+    </section>
+
+    <div class="tool">
+      <div id="calc"></div>
+      <aside class="promo">
+        <img src="../assets/icon.png" alt="" width="44" height="44">
+        <h2>Check your funnel without leaving your ad account</h2>
+        <p>Ad ROI Calculator for Chrome sits in the browser side panel. Copy numbers from your ad account or report. The panel stays open when you switch tabs.</p>
+        <ul>
+          <li>Conversion rates, CPA, ROAS and more</li>
+          <li>Build your own calculator from the metrics you use</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-conversion-rate">Add to Chrome — free</a>
+        <p class="fine">The free version sends no data anywhere.</p>
+      </aside>
+    </div>
+
+    <article class="prose">
+      <h2>How to calculate conversion rate</h2>
+      <span class="formula">Conversion rate = Orders ÷ Visitors × 100%</span>
+      <p>If 5,000 people visited and 100 bought, the conversion rate is 100 ÷ 5,000 = <strong>2%</strong>.</p>
+      <p>The same formula works for any goal: leads ÷ visitors, sign-ups ÷ visitors, installs ÷ clicks. Pick the goal that matters and count visitors the same way each time.</p>
+
+      <h2>Find where the funnel leaks</h2>
+      <p>One overall rate hides where people leave. Split it into steps. Out of 5,000 visitors, 400 add to cart (8%), 200 start checkout (4%) and 100 order (2%). Step by step:</p>
+      <table>
+        <thead><tr><th>Step</th><th>People</th><th>Share of the previous step</th></tr></thead>
+        <tbody>
+          <tr><td>Visit</td><td class="num">5,000</td><td class="num">—</td></tr>
+          <tr><td>Add to cart</td><td class="num">400</td><td class="num">8%</td></tr>
+          <tr><td>Start checkout</td><td class="num">200</td><td class="num">50%</td></tr>
+          <tr><td>Order</td><td class="num">100</td><td class="num">50%</td></tr>
+        </tbody>
+      </table>
+      <p>Half of the people who start checkout leave. That is the first place to look: shipping costs, forced sign-up, payment options.</p>
+
+      <h2>Why small gains matter</h2>
+      <p>Raising conversion from 2% to 2.5% means 125 orders instead of 100 from the same traffic. That is 25% more orders, and a cost per order that is 20% lower. See what it does to your <a href="../cpa-calculator/">CPA</a>.</p>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>How do you calculate conversion rate?</summary>
+          <p>Divide the number of orders (or leads, or sign-ups) by the number of visitors, then multiply by 100. 100 orders from 5,000 visitors is a conversion rate of 2%.</p></details>
+        <details><summary>What is a good conversion rate?</summary>
+          <p>It varies widely with industry, product price, device and traffic source, so a single benchmark misleads. Track your own rate over time, and compare the steps of your funnel against each other.</p></details>
+        <details><summary>What counts as a visitor?</summary>
+          <p>Use the same definition every time. This calculator counts clicks from ads. Analytics tools often count sessions or users, so numbers from different tools will not match exactly.</p></details>
+        <details><summary>How does conversion rate affect ad cost?</summary>
+          <p>Cost per order = CPC ÷ conversion rate. At a fixed CPC, doubling the conversion rate halves the cost of an order.</p></details>
+      </div>
+
+      <h2>More calculators</h2>
+      <div class="related">
+        <a href="../cpc-calculator/"><strong>CPC calculator</strong><span>Cost per click, CTR and cost per order</span></a>
+        <a href="../cpa-calculator/"><strong>CPA calculator</strong><span>Cost per customer and break-even CPA</span></a>
+        <a href="../cpl-calculator/"><strong>CPL calculator</strong><span>Cost per lead and per customer</span></a>
+        <a href="../roas-calculator/"><strong>ROAS calculator</strong><span>Return on ad spend and ACOS</span></a>
+      </div>
+    </article>
+
+    <section class="cta-band">
+      <div>
+        <h2>Your funnel, one click away in every tab</h2>
+        <p>Get the same calculator in your Chrome side panel, with every metric from CPM to LTV and ready funnels for your business.</p>
+      </div>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=site-conversion-rate">Add to Chrome — free</a>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../">Profit goal planner</a>
+        <a href="../roas-calculator/">ROAS calculator</a>
+        <a href="../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../cpm-calculator/">CPM calculator</a>
+        <a href="../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../cpa-calculator/">CPA calculator</a>
+        <a href="../cpl-calculator/">CPL calculator</a>
+        <a href="../cac-calculator/">CAC calculator</a>
+        <a href="../ltv-calculator/">LTV calculator</a>
+        <a href="../roi-calculator/">ROI calculator</a>
+        <a href="../cpc-calculator/">CPC calculator</a>
+        <a href="../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../assets/app.js';
+    mountCalculator(document.getElementById('calc'), {
+      fields: [
+        { key: 'clicks', label: "Visitors (clicks)" },
+        { key: 'purchases', label: "Orders" },
+        { key: 'cvr', label: "Conversion rate", hint: "Orders ÷ visitors" },
+        { heading: "Funnel steps (optional)" },
+        { key: 'atc', label: "Add to cart" },
+        { key: 'atc_rate', label: "Add-to-cart rate", hint: "Add to cart ÷ visitors" },
+        { key: 'checkout', label: "Checkouts started" },
+        { key: 'checkout_rate', label: "Checkout rate", hint: "Checkouts ÷ visitors" }
+      ],
+      example: {clicks: 5000, atc: 400, checkout: 200, purchases: 100},
+      summary: (v) => {
+        if (v.cvr === undefined) return '';
+        let s = `Conversion rate <strong>${fmt(v.cvr, 'percent')}%</strong>: ${fmt(v.purchases, 'number')} orders from ${fmt(v.clicks, 'number')} visitors.`;
+        if (v.atc && v.checkout && v.purchases !== undefined) {
+          s += ` Of every 100 people who add to cart, ${fmt((v.purchases / v.atc) * 100, 'number')} buy.`;
+        }
+        return s;
+      }
+    });
+  </script>
+</body>
+</html>
