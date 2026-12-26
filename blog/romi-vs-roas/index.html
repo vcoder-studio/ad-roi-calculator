@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF2C7RS9Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NF2C7RS9Q4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROMI Calculator: ROAS vs ROMI on the Same Campaign</title>
+  <meta name="description" content="ROMI = (revenue × margin − ad spend) ÷ ad spend. Two campaigns with the same budget, and why the higher ROAS can lose. Includes a calculator.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/ad-roi-calculator/blog/romi-vs-roas/">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ROMI Calculator: ROAS vs ROMI on the Same Campaign">
+  <meta property="og:description" content="ROMI = (revenue × margin − ad spend) ÷ ad spend. Two campaigns with the same budget, and why the higher ROAS can lose. Includes a calculator.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/ad-roi-calculator/blog/romi-vs-roas/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "ROMI vs ROAS: same campaign, two different answers",
+  "description": "ROMI = (revenue × margin − ad spend) ÷ ad spend. Two campaigns with the same budget, and why the higher ROAS can lose. Includes a calculator.",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "mainEntityOfPage": "https://vcoder-studio.github.io/ad-roi-calculator/blog/romi-vs-roas/",
+  "image": "https://vcoder-studio.github.io/ad-roi-calculator/assets/icon.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Vcoder Studio",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Vcoder Studio",
+    "url": "https://vcoder-studio.github.io/ad-roi-calculator/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../../"><img src="../../assets/icon.png" alt="" width="30" height="30"> Ad ROI Calculator</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../../roas-calculator/">ROAS</a>
+        <a href="../../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../../ad-budget-calculator/">Ad budget</a>
+        <a href="../../blog/">Blog</a>
+        <a class="btn btn-primary btn-small" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=blog-romi-vs-roas">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow"><a href="../">Blog</a> · <time datetime="2026-12-26">December 26, 2026</time></p>
+      <h1>ROMI vs ROAS: same campaign, two different answers</h1>
+      <p class="lead">ROAS counts revenue, ROMI (return on marketing investment) counts profit. On $1,000 of spend, a ROAS of 5 at a 22% margin gives a ROMI of 10%, and a ROAS of 3 at a 60% margin gives 80%.</p>
+    </section>
+
+    <article class="prose">
+<p>Say Owen sells phone accessories online. He resells a well-known brand of headphones at a 22% margin, and he sells his own phone cases at 60%. Each product had a $1,000 ad campaign last month. The headphones show a ROAS (return on ad spend) of 5, the cases show 3, and Owen is about to move the cases budget over to headphones.</p>
+
+      <h2>What is the difference between ROAS and ROMI?</h2>
+      <p>ROAS divides ad revenue by ad spend, so it says how many dollars of sales one ad dollar brought. ROMI (return on marketing investment) divides the profit left after ads by ad spend, so it says how many dollars of profit one ad dollar brought. A ROMI calculator needs one number that ROAS ignores: the margin before ads.</p>
+      <span class="formula">ROAS = Ad revenue ÷ Ad spend</span>
+      <span class="formula">ROMI = (Ad revenue × Margin before ads − Ad spend) ÷ Ad spend</span>
+      <p>Margin before ads is the share of the price you keep after product cost, payment fees and shipping. Two campaigns with the same ROAS can have very different ROMI, because the same $5,000 of sales is worth a different amount in each shop.</p>
+
+      <h2>How do you calculate ROMI for the headphones?</h2>
+      <p>Start with the profit the sales left before ads, then subtract the ads. The headphones brought 5,000 ÷ 1,000 = a ROAS of 5. At a 22% margin that is 5,000 × 22% = $1,100 of profit before ads. After the $1,000 of spend, 1,100 − 1,000 = $100 is left. ROMI is 100 ÷ 1,000 = 10%.</p>
+      <p>Ten cents of profit on every ad dollar. The calculator below holds these numbers, so you can change the margin and see what happens.</p>
+    </article>
+
+    <div class="tool">
+      <div>
+        <h2 class="tool-title">ROMI calculator</h2>
+        <div id="calc"></div>
+      </div>
+      <aside class="promo">
+        <img src="../../assets/icon.png" alt="" width="44" height="44">
+        <h2>Keep this calculator open while you work</h2>
+        <p>Ad ROI Calculator is a free Chrome side panel. Build your own calculator from the metrics you need, enter the numbers you have in any order, and the rest is calculated.</p>
+        <ul>
+          <li>Try what-if scenarios in seconds</li>
+          <li>The formula behind every metric</li>
+          <li>Works offline, no signup</li>
+        </ul>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/fnnnlndhfjnbdaienmlfkkcjajhhiaon?utm_source=blog-romi-vs-roas">Add to Chrome, free</a>
+      </aside>
+    </div>
+
+    <article class="prose">
+<h2>Which campaign wins on ROMI?</h2>
+      <p>The cases, and by a wide margin, even though their ROAS is lower. Their sales are $3,000, which is 3,000 ÷ 1,000 = a ROAS of 3. At a 60% margin, 3,000 × 60% = $1,800 before ads. Take away the $1,000 and 1,800 − 1,000 = $800 remains. ROMI is 800 ÷ 1,000 = 80%.</p>
+      <table>
+        <thead><tr><th>Campaign</th><th>ROAS</th><th>Margin before ads</th><th>Profit after ads</th><th>ROMI</th></tr></thead>
+        <tbody>
+          <tr><td>Headphones</td><td>5</td><td>22%</td><td>$100</td><td>10%</td></tr>
+          <tr><td>Own phone cases</td><td>3</td><td>60%</td><td>$800</td><td>80%</td></tr>
+        </tbody>
+      </table>
+      <p>The cases' $3,000 of sales leaves more profit than the headphones' $5,000, because the cases carry nearly three times the margin. A report sorted by ROAS puts the weaker campaign on top.</p>
+
+      <h2>How far is each campaign from losing money?</h2>
+      <p>Break-even ROAS is 1 ÷ margin before ads. It is the ROAS at which ROMI is exactly 0%. For the headphones it is 1 ÷ 22% = 4.55. For the cases it is 1 ÷ 60% = 1.67.</p>
+      <p>That puts the headphones only 0.45 above the line. If the ROAS slips to 4.5, sales are $4,500, and 4,500 × 22% = $990 of profit before ads. After the $1,000 of spend, 990 − 1,000 = −$10. A small dip in conversion and the best-looking campaign loses money. The cases could fall from 3 to 2 and still stay above their break-even of 1.67.</p>
+      <p>The same logic is behind <a href="../target-roas-from-profit-goal/">setting a target ROAS from a profit goal</a>: the target has to come from the margin of each product, not from one number for the whole account.</p>
+
+      <h2>What Owen does with the budget</h2>
+      <p>He does not move the whole budget. If both campaigns kept their results, the $2,000 earns 100 + 800 = $900 of profit as it is. Putting all of it into the cases would earn 800 + 800 = $1,600 only if their returns held, and returns usually fall as a campaign grows. So he cuts the headphones budget, moves $500 to the cases, and checks ROMI again after a week before moving more.</p>
+      <p>For a quick check of your own campaigns, the <a href="../../roi-calculator/">ROI calculator</a> takes the same inputs.</p>
+
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details open><summary>Is ROMI the same as ROI?</summary>
+          <p>For ad campaigns they use the same formula when ad spend is your only cost. ROI usually widens the bottom line to include other bills, such as an agency fee. The <a href="../google-ads-roi/">Google Ads ROI</a> article shows how a $600 fee changes the result.</p></details>
+        <details><summary>Can ROMI be negative?</summary>
+          <p>Yes. It happens whenever the margin on your sales is smaller than the ad spend. The headphones at a ROAS of 3 would give 3,000 × 22% = $660, and 660 − 1,000 = −$340, a ROMI of −34%.</p></details>
+        <details><summary>Should I stop looking at ROAS?</summary>
+          <p>No. ROAS is the number ad platforms show and bid on, so you will keep working with it. Use ROMI to decide which campaign deserves the money, and use break-even ROAS to see how much room each one has.</p></details>
+      </div>
+
+      <h2>Keep going</h2>
+      <div class="related">
+        <a href="../../roi-calculator/"><strong>Marketing ROI Calculator</strong><span>Free, in your browser</span></a>
+        <a href="../google-ads-roi/"><strong>Google Ads ROI: count the costs the ad account does not see</strong><span>Article</span></a>
+        <a href="../target-roas-from-profit-goal/"><strong>How to set a target ROAS from the profit you want</strong><span>Article</span></a>
+        <a href="../acos-to-roas/"><strong>ACOS to ROAS: how to convert one into the other</strong><span>Article</span></a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <span>© Vcoder Studio · Ad ROI Calculator</span>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="../../">Profit goal planner</a>
+        <a href="../../blog/">Blog</a>
+        <a href="../../roas-calculator/">ROAS calculator</a>
+        <a href="../../break-even-roas-calculator/">Break-even ROAS</a>
+        <a href="../../cpm-calculator/">CPM calculator</a>
+        <a href="../../ad-budget-calculator/">Ad budget calculator</a>
+        <a href="../../cpa-calculator/">CPA calculator</a>
+        <a href="../../cpl-calculator/">CPL calculator</a>
+        <a href="../../cac-calculator/">CAC calculator</a>
+        <a href="../../ltv-calculator/">LTV calculator</a>
+        <a href="../../roi-calculator/">ROI calculator</a>
+        <a href="../../cpc-calculator/">CPC calculator</a>
+        <a href="../../conversion-rate-calculator/">Conversion rate calculator</a>
+        <a href="../../marketing-metrics-calculator/">Marketing metrics calculator</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="mailto:client.care@tutamail.com?subject=Ad%20ROI%20Calculator">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { mountCalculator, fmt } from '../../assets/app.js';
+    const line = "ROAS is {roas:float}, but ROMI is {romi:percent}. Profit after ads is {net_profit:currency}.";
+    mountCalculator(document.getElementById('calc'), {
+      help: "Enter ad spend, ad revenue and your margin before ads. ROMI, profit and break-even ROAS are calculated for you.",
+      fields: [
+  {
+    "key": "ad_spend",
+    "label": "Ad spend",
+    "hint": "What you paid for the ads"
+  },
+  {
+    "key": "revenue",
+    "label": "Ad revenue",
+    "hint": "Sales that came from those ads"
+  },
+  {
+    "key": "roas",
+    "label": "ROAS",
+    "hint": "Revenue per $1 of ad spend"
+  },
+  {
+    "key": "gross_margin",
+    "label": "Margin before ads",
+    "hint": "Share of the price left after product, fees and shipping"
+  },
+  {
+    "key": "break_even_roas",
+    "label": "Break-even ROAS"
+  },
+  {
+    "key": "net_profit",
+    "label": "Profit after ads"
+  },
+  {
+    "key": "romi",
+    "label": "ROMI"
+  }
+],
+      example: {
+  "ad_spend": 1000,
+  "revenue": 5000,
+  "gross_margin": 0.22
+},
+      summary: (v) => {
+        const need = [...line.matchAll(/\{(\w+):(\w+)\}/g)];
+        if (!need.length || need.some((m) => v[m[1]] === undefined)) return '';
+        return line.replace(/\{(\w+):(\w+)\}/g, (_, k, f) => '<strong>' + fmt(v[k], f) + (f === 'percent' ? '%' : '') + '</strong>');
+      }
+    });
+  </script>
+</body>
+</html>
